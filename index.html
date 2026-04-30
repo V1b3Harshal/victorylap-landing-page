@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Victory Lap Barbershop | No Luck. All Hustle.</title>
+    <meta
+      name="description"
+      content="Victory Lap Barbershop: barberia giovane, premium e urbana. Ogni taglio e' il tuo giro di vittoria."
+    />
+    <meta name="theme-color" content="#112d1b" />
+
+    <meta property="og:title" content="Victory Lap Barbershop" />
+    <meta
+      property="og:description"
+      content="Step in sharp. Step out winning. Scopri Victory Lap Barbershop."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="assets/fotoDavanti.jpg" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <a class="skip-link" href="#main">Vai al contenuto</a>
+
+    <header class="site-header" data-header>
+      <nav class="navbar" aria-label="Navigazione principale">
+        <a class="brand" href="#home" aria-label="Victory Lap Barbershop home">
+          <img src="assets/logo.jpg" alt="Logo Victory Lap Barbershop" />
+          <span>Victory Lap</span>
+        </a>
+
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-label="Apri il menu"
+          aria-controls="primary-menu"
+          aria-expanded="false"
+          data-menu-toggle
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <div class="nav-panel" id="primary-menu" data-nav-panel>
+          <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#tagli">Tagli</a></li>
+            <li><a href="#servizi">Servizi</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#orari">Orari</a></li>
+            <li><a href="#contatti">Dove Siamo</a></li>
+          </ul>
+          <a class="btn btn-small btn-primary magnetic" href="#contatti">
+            <span>Prenota ora</span>
+          </a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="home" aria-label="Victory Lap Barbershop">
+        <div class="hero-bg" data-parallax></div>
+        <div class="hero-noise" aria-hidden="true"></div>
+        <svg
+          class="lap-line"
+          viewBox="0 0 1200 760"
+          role="img"
+          aria-label="Linea rossa ispirata a una curva da circuito"
+        >
+          <path
+            d="M-30 560 C150 430 250 650 415 490 C540 368 470 205 670 235 C850 260 770 505 980 455 C1098 426 1128 320 1230 338"
+          />
+        </svg>
+
+        <div class="hero-content section-shell">
+          <div class="hero-copy reveal">
+            <div class="eyebrow">
+              <span class="race-dot"></span>
+              Winners only barbershop
+            </div>
+            <img
+              class="hero-logo"
+              src="assets/logo.jpg"
+              alt="Monogram VL Victory Lap"
+              width="160"
+              height="160"
+            />
+            <h1>Victory Lap Barbershop</h1>
+            <p class="hero-subtitle">Ogni taglio &egrave; il tuo giro di vittoria.</p>
+            <div class="hero-actions">
+              <a class="btn btn-primary magnetic" href="#proprietario">
+                <span>Scopri la barberia</span>
+              </a>
+              <a class="btn btn-ghost magnetic" href="#contatti">
+                <span>Prenota il tuo taglio</span>
+              </a>
+            </div>
+          </div>
+
+          <aside class="hero-card reveal" aria-label="Claim Victory Lap">
+            <span class="card-kicker">Track 01</span>
+            <strong>No Luck &middot; All Hustle</strong>
+            <p>Your cut. Your victory lap.</p>
+          </aside>
+        </div>
+
+        <div class="scroll-cue" aria-hidden="true">
+          <span></span>
+        </div>
+      </section>
+
+      <section class="cuts section-pad" id="tagli">
+        <div class="section-shell cuts-head">
+          <div class="section-heading reveal">
+            <span class="section-tag">Cut lineup</span>
+            <h2>Dieci look pronti per la tua victory lap.</h2>
+          </div>
+
+          <div class="cuts-copy reveal">
+            <p>
+              Una selezione scorrevole di tagli da usare come ispirazione: fade,
+              texture, linee pulite e attitudine da traguardo.
+            </p>
+            <div class="cuts-controls" aria-label="Controlli carosello tagli">
+              <button class="cut-arrow" type="button" aria-label="Scorri tagli a sinistra" data-cuts-prev>
+                &larr;
+              </button>
+              <button class="cut-arrow" type="button" aria-label="Scorri tagli a destra" data-cuts-next>
+                &rarr;
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="cuts-rail-wrap">
+          <div class="cuts-rail" data-cuts-track aria-label="Tagli disponibili">
+            <article class="cut-card reveal">
+              <div class="cut-image-shell">
+                <img src="assets/Taglio_1.jpg" alt="Taglio Victory Lap 1" loading="lazy" decoding="async" data-cut-image />
+                <span class="cut-fallback">Taglio 01</span>
+              </div>
+              <div class="cut-card-meta">
+                <span>01</span>
+                <h3>Clean Fade</h3>
+              </div>
+            </article>
+            <article class="cut-card reveal">
+              <div class="cut-image-shell">
+                <img src="assets/Taglio_2.jpg" alt="Taglio Victory Lap 2" loading="lazy" decoding="async" data-cut-image />
+                <span class="cut-fallback">Taglio 02</span>
+              </div>
+              <div class="cut-card-meta">
+                <span>02</span>
+                <h3>Sharp Crop</h3>
+              </div>
+            </article>
+            <article class="cut-card reveal">
+              <div class="cut-image-shell">
+                <img src="assets/Taglio_3.jpg" alt="Taglio Victory Lap 3" loading="lazy" decoding="async" data-cut-image />
+                <span class="cut-fallback">Taglio 03</span>
+              </div>
+              <div class="cut-card-meta">
+                <span>03</span>
+                <h3>Skin Line</h3>
+              </div>
+            </article>
+            <article class="cut-card reveal">
+              <div class="cut-image-shell">
+                <img src="assets/Taglio_4.jpg" alt="Taglio Victory Lap 4" loading="lazy" decoding="async" data-cut-image />
+                <span class="cut-fallback">Taglio 04</span>
+              </div>
+              <div class="cut-card-meta">
+                <span>04</span>
+                <h3>Textured Top</h3>
+              </div>
+            </article>
+            <article class="cut-card reveal">
+              <div class="cut-image-shell">
+                <img src="assets/Taglio_5.jpg" alt="Taglio Victory Lap 5" loading="lazy" decoding="async" data-cut-image />
+                <span class="cut-fallback">Taglio 05</span>
+              </div>
+              <div class="cut-card-meta">
+                <span>05</span>
+                <h3>Low Fade</h3>
+              </div>
+            </article>
+            <article class="cut-card reveal">
+              <div class="cut-image-shell">
+                <img src="assets/Taglio_6.jpg" alt="Taglio Victory Lap 6" loading="lazy" decoding="async" data-cut-image />
+                <span class="cut-fallback">Taglio 06</span>
+              </div>
+              <div class="cut-card-meta">
+                <span>06</span>
+                <h3>Mid Fade</h3>
+              </div>
+            </article>
+            <article class="cut-card reveal">
+              <div class="cut-image-shell">
+                <img src="assets/Taglio_7.jpg" alt="Taglio Victory Lap 7" loading="lazy" decoding="async" data-cut-image />
+                <span class="cut-fallback">Taglio 07</span>
+              </div>
+              <div class="cut-card-meta">
+                <span>07</span>
+                <h3>High Fade</h3>
+              </div>
+            </article>
+            <article class="cut-card reveal">
+              <div class="cut-image-shell">
+                <img src="assets/Taglio_8.jpg" alt="Taglio Victory Lap 8" loading="lazy" decoding="async" data-cut-image />
+                <span class="cut-fallback">Taglio 08</span>
+              </div>
+              <div class="cut-card-meta">
+                <span>08</span>
+                <h3>Beard Blend</h3>
+              </div>
+            </article>
+            <article class="cut-card reveal">
+              <div class="cut-image-shell">
+                <img src="assets/Taglio_9.jpg" alt="Taglio Victory Lap 9" loading="lazy" decoding="async" data-cut-image />
+                <span class="cut-fallback">Taglio 09</span>
+              </div>
+              <div class="cut-card-meta">
+                <span>09</span>
+                <h3>Fresh Waves</h3>
+              </div>
+            </article>
+            <article class="cut-card reveal">
+              <div class="cut-image-shell">
+                <img src="assets/Taglio_10.jpg" alt="Taglio Victory Lap 10" loading="lazy" decoding="async" data-cut-image />
+                <span class="cut-fallback">Taglio 10</span>
+              </div>
+              <div class="cut-card-meta">
+                <span>10</span>
+                <h3>Race Ready</h3>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="owner section-pad" id="proprietario">
+        <div class="section-shell owner-layout">
+          <div class="owner-media reveal">
+            <div class="owner-frame">
+              <img
+                src="assets/fotoProprietarioNelNegozio.jpg"
+                alt="Ritratto editoriale all'interno di Victory Lap Barbershop"
+                loading="lazy"
+                decoding="async"
+              />
+              <span class="owner-badge">VL / 01</span>
+            </div>
+          </div>
+
+          <div class="owner-copy reveal">
+            <span class="section-tag">Behind the chair</span>
+            <h2>La mentalita' prima del taglio.</h2>
+            <p class="lead">
+              La barberia ha un volto, una postura e una regola semplice:
+              niente fortuna, solo cura, costanza e fame di dettaglio.
+            </p>
+            <p>
+              Questa e' l'energia che trovi entrando da Victory Lap: ambiente pulito,
+              stile street, precisione da pista e una presenza che rende ogni taglio
+              piu' personale.
+            </p>
+
+            <div class="owner-signature" aria-label="Claim Victory Lap">
+              <span>No luck</span>
+              <strong>All hustle</strong>
+              <small>Step in sharp. Step out winning.</small>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="services section-pad" id="servizi">
+        <div class="section-shell">
+          <div class="section-heading centered reveal">
+            <span class="section-tag">Servizi</span>
+            <h2>Scegli la tua prossima linea vincente.</h2>
+            <p>
+              Tagli, barba e styling con attitudine racing: puliti, decisi,
+              pronti per il traguardo.
+            </p>
+          </div>
+
+          <div class="service-grid">
+            <article class="service-card reveal tilt-card">
+              <span class="service-number">01</span>
+              <h3>Taglio Uomo</h3>
+              <p>Consulenza, forma e finitura per un risultato ordinato e personale.</p>
+              <span class="service-note">Chiedi in barberia</span>
+            </article>
+            <article class="service-card reveal tilt-card">
+              <span class="service-number">02</span>
+              <h3>Barba</h3>
+              <p>Rasatura, definizione e cura della barba con linee pulite.</p>
+              <span class="service-note">Su richiesta</span>
+            </article>
+            <article class="service-card reveal tilt-card">
+              <span class="service-number">03</span>
+              <h3>Taglio + Barba</h3>
+              <p>Il pit stop completo per uscire sharp dalla testa al profilo.</p>
+              <span class="service-note">Chiedi in barberia</span>
+            </article>
+            <article class="service-card reveal tilt-card">
+              <span class="service-number">04</span>
+              <h3>Skin Fade</h3>
+              <p>Sfumatura pulita, progressiva, precisa fino alla pelle.</p>
+              <span class="service-note">Su richiesta</span>
+            </article>
+            <article class="service-card reveal tilt-card">
+              <span class="service-number">05</span>
+              <h3>Styling</h3>
+              <p>Finish, prodotto e direzione per portare il look al livello dopo.</p>
+              <span class="service-note">Chiedi in barberia</span>
+            </article>
+            <article class="service-card reveal tilt-card">
+              <span class="service-number">06</span>
+              <h3>Trattamenti</h3>
+              <p>Cura capelli e dettagli su misura per mantenere il taglio fresco.</p>
+              <span class="service-note">Su richiesta</span>
+            </article>
+          </div>
+
+          <div class="section-cta reveal">
+            <p>Scegli il tuo prossimo pit stop.</p>
+            <a class="btn btn-primary magnetic" href="#contatti">
+              <span>Contattaci</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="gallery section-pad" id="gallery">
+        <div class="section-shell">
+          <div class="section-heading centered reveal">
+            <span class="section-tag">Gallery</span>
+            <h2>Dentro la victory lane.</h2>
+            <p>
+              Esterno, postazioni, lounge e dettagli: il carattere del barbershop
+              parla gia' dalle pareti.
+            </p>
+          </div>
+
+          <div class="gallery-grid">
+            <button
+              class="gallery-item gallery-large reveal"
+              type="button"
+              data-lightbox="assets/fotoDavanti.jpg"
+              data-title="Esterno Victory Lap"
+              aria-label="Apri foto esterno Victory Lap"
+            >
+              <img
+                src="assets/fotoDavanti.jpg"
+                alt="Esterno della barberia Victory Lap con logo sulla vetrina"
+                loading="lazy"
+                decoding="async"
+              />
+              <span>Esterno Victory Lap</span>
+            </button>
+            <button
+              class="gallery-item gallery-wide reveal"
+              type="button"
+              data-lightbox="assets/Interno.jpg"
+              data-title="Postazioni barberia"
+              aria-label="Apri foto postazioni barberia"
+            >
+              <img
+                src="assets/Interno.jpg"
+                alt="Postazioni barberia con parete camouflage e luci geometriche"
+                loading="lazy"
+                decoding="async"
+              />
+              <span>Postazioni barberia</span>
+            </button>
+            <button
+              class="gallery-item gallery-wide gallery-lounge-wide reveal"
+              type="button"
+              data-lightbox="assets/Interno2.jpg"
+              data-title="Lounge Victory Lap"
+              aria-label="Apri foto lounge Victory Lap in formato largo"
+            >
+              <img
+                src="assets/Interno2.jpg"
+                alt="Zona lounge Victory Lap con divano nero e parete camouflage"
+                loading="lazy"
+                decoding="async"
+              />
+              <span>Lounge area</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="hours section-pad" id="orari">
+        <div class="section-shell split-layout">
+          <div class="section-heading reveal">
+            <span class="section-tag">Orari</span>
+            <h2>Racing dashboard.</h2>
+            <p>
+              Gli orari possono variare: contattaci per conferma o prenotazione.
+            </p>
+          </div>
+
+          <div class="hours-card reveal" aria-label="Orari Victory Lap Barbershop">
+            <div class="hours-row">
+              <span>Luned&igrave;</span>
+              <strong>Chiuso</strong>
+            </div>
+            <div class="hours-row active">
+              <span>Marted&igrave; - Sabato</span>
+              <strong>09:00 - 19:00</strong>
+            </div>
+            <div class="hours-row">
+              <span>Domenica</span>
+              <strong>Chiuso</strong>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact section-pad" id="contatti">
+        <div class="section-shell contact-layout">
+          <div class="contact-panel reveal">
+            <span class="section-tag">Dove siamo</span>
+            <h2>Pronto per il tuo prossimo giro?</h2>
+            <p>
+              Aggiorna i placeholder qui sotto con indirizzo, telefono e profilo
+              Instagram ufficiali della barberia.
+            </p>
+
+            <address class="contact-list">
+              <!-- Sostituisci questi placeholder con i dati reali della barberia. -->
+              <span>
+                <small>Indirizzo</small>
+                Inserisci qui l'indirizzo della barberia
+              </span>
+              <span>
+                <small>Telefono</small>
+                Inserisci qui il numero
+              </span>
+              <span>
+                <small>Instagram</small>
+                Inserisci qui il profilo Instagram
+              </span>
+            </address>
+
+            <div class="contact-actions">
+              <!-- Aggiorna gli href quando avrai i dati reali. -->
+              <a
+                class="btn btn-primary magnetic"
+                href="https://www.google.com/maps/search/?api=1&query=Inserisci%20qui%20l%27indirizzo%20della%20barberia"
+                target="_blank"
+                rel="noreferrer"
+              >
+                <span>Apri su Google Maps</span>
+              </a>
+              <a class="btn btn-ghost magnetic" href="#contatti">
+                <span>Chiama ora</span>
+              </a>
+              <a class="btn btn-ghost magnetic" href="#contatti">
+                <span>Scrivici su Instagram</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="map-placeholder reveal" aria-label="Anteprima posizione">
+            <div class="map-track" aria-hidden="true"></div>
+            <img
+              src="assets/logo.jpg"
+              alt="Logo Victory Lap su pannello contatti"
+              loading="lazy"
+              decoding="async"
+            />
+            <p>Your cut. Your victory lap.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="section-shell footer-layout">
+        <a class="footer-brand" href="#home" aria-label="Torna alla home">
+          <img src="assets/logo.jpg" alt="Logo Victory Lap Barbershop" />
+        </a>
+        <p>Victory Lap Barbershop &mdash; No Luck. All Hustle.</p>
+        <ul class="footer-links" aria-label="Link rapidi">
+          <li><a href="#tagli">Tagli</a></li>
+          <li><a href="#servizi">Servizi</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#contatti">Contatti</a></li>
+        </ul>
+        <small>&copy; <span data-year></span> Victory Lap Barbershop. Tutti i diritti riservati.</small>
+      </div>
+    </footer>
+
+    <div class="lightbox" data-lightbox-modal hidden>
+      <button class="lightbox-close" type="button" aria-label="Chiudi gallery" data-lightbox-close>
+        &times;
+      </button>
+      <figure class="lightbox-content" role="dialog" aria-modal="true" aria-label="Foto gallery">
+        <img src="" alt="" data-lightbox-image />
+        <figcaption data-lightbox-caption></figcaption>
+      </figure>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
