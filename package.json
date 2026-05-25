@@ -1,0 +1,8 @@
+{
+  "name": "victorylap-landing-page",
+  "version": "1.0.0",
+  "description": "Static landing page for Victory Lap",
+  "scripts": {
+    "build": "echo 'No build step required for static site'"
+  }
+}

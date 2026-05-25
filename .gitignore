@@ -9,3 +9,7 @@ chrome-profile*/
 .playwright/
 playwright-report/
 test-results/
+
+# Cloudflare Wrangler
+.wrangler/
+
